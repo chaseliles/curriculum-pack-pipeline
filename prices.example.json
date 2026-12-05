@@ -1,0 +1,5 @@
+{
+  "store": "Example Math Store",
+  "modules": {"sample-m1": 12, "sample-m2": 12},
+  "bundle": 20
+}

@@ -1,0 +1,18 @@
+{
+  "store": "Example Math Store",
+  "subject": "Algebra 2",
+  "grades": "10th, 11th, 12th",
+  "course_dir": "sample-course",
+  "out_dir": "out",
+  "desk_dir": "desk",
+  "review_dir": "review",
+  "prices_file": "prices.example.json",
+  "disclaimer": "Original classroom materials. Not affiliated with any publisher or agency.",
+  "keywords": "algebra 2, guided notes, quizzes, practice tests, answer keys, high school math",
+  "flag_words": ["ISBN", "Inclusion Notes", "DRAFT"],
+  "bundle": {"sku": "sample-year", "title": "Algebra 2 Sample Bundle"},
+  "modules": [
+    {"sku": "sample-m1", "number": 1, "folder": "Module 1 - Linear Functions", "title": "Algebra 2 Module 1 Linear Functions", "phrase": "Linear Functions"},
+    {"sku": "sample-m2", "number": 2, "folder": "Module 2 - Quadratic Functions", "title": "Algebra 2 Module 2 Quadratic Functions", "phrase": "Quadratic Functions"}
+  ]
+}

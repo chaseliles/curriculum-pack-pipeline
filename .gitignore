@@ -1,0 +1,9 @@
+out/
+review/
+desk/
+sample-course/
+course.json
+prices.json
+__pycache__/
+*.pyc
+.venv/
